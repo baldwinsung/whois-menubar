@@ -6,7 +6,7 @@
 > once, as an MCP tool or from the command line:
 > `onlinepresence 8.8.8.8 1.1.1.1`
 > To remove the app:
-> `curl -fsSLO https://raw.githubusercontent.com/baldwinsung/homebrew-tap/main/uninstall-menubar-apps.sh && bash uninstall-menubar-apps.sh whois`
+> `osascript -e 'quit app "SimpleWhoisGeo"'; rm -rf /Applications/SimpleWhoisGeo.app; defaults delete com.baldwinsung.SimpleWhoisGeo`
 
 A macOS menu bar app for bulk WHOIS lookups on IP addresses.
 
